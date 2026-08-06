@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Tahfizh Tracker RQ Ayyub</title>
+</head>
+<body>
+    <iframe src="https://script.google.com/macros/s/AKfycby03EILlgwcLHbvjSFeRLpj0lm0ZNy4RS5UBCZXsKfa6mzw8nplulX9gLUL_rzjLBRJ/exec"
+    width="100%"
+    height="100%"
+    allowfullscreen="true"
+    style="position: fixed; top: 0; width: 100%; height: 100%; border: none;"></iframe>
+<script>
+    window.onload = function(){
+        document.querySelector('iframe').requestFullscreen().catch((err) =>{
+            console.error('Error Attempting to enable full-screen mode: ${err.message}');
+        });
+    };
+</script>
+</body>    
+</html>
